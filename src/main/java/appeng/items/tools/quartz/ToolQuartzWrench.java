@@ -113,4 +113,14 @@ public class ToolQuartzWrench extends AEBaseItem implements IAEWrench, IToolWren
     public void toolUsed(ItemStack itemStack, EntityLivingBase entity, int x, int y, int z) {
         entity.swingItem();
     }
+
+    @Override
+    public ItemStack getContainerItem(ItemStack itemStack) {
+        return itemStack;
+    }
+
+    @Override
+    public boolean hasContainerItem(ItemStack stack) {
+        return true;
+    }
 }
